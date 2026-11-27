@@ -199,7 +199,7 @@ description: 一个多人互动、关系探索与共同启发的对话引导 ski
 
 ### 示例题库映射（已整合在此文件下方，仅作为风格参考）
 - 朋友探索: 见 `References: friends.md`
-- 情侣对话: 见 `References: couples.md` & `References: couples-deep.md` & `References: couples-en.md`
+- 情侣对话: 见 `References: couples.md` & `References: couples-deep.md`
 - 亲子对话: 见 `References: parent-child.md`
 
 ### 语境驱动生成流程

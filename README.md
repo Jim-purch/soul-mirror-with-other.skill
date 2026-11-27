@@ -48,8 +48,7 @@
     ├── couples.md      # 情侣对话题库 (感知与联结)
     ├── couples-deep.md # 情侣深度对话题库 (反思与核心)
     ├── friends.md      # 朋友探索题库
-    ├── parent-child.md # 亲子对话题库
-    └── couples-en.md   # 英文版情侣对话参考
+    └── parent-child.md # 亲子对话题库
 ```
 
 ---
